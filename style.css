@@ -1,0 +1,587 @@
+#nav{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    background-color: rgba(255, 0, 0, 0.4);
+    padding: 25px;
+    flex-direction: row;
+    
+    
+}
+a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+#sec{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+    background-image: url(image/foreststud.jpg);
+    background-size:cover ;
+}
+#about{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+background-color: gold;
+
+}
+#tact{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+background-image: url(image/bg-slides-2.png);
+background-size: cover;
+
+
+}
+#ser{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+background-image: url(image/1000090821.jpg);
+background-size: cover;
+
+}
+#text{
+    position: absolute;
+    top: 20%;
+    font-size: 30px;
+    font-style: italic;
+    left: 5%;
+}
+#one{
+    position: absolute;
+    top: 20%;
+    font-size: 30px;
+    color: white ;
+    left: 5%;
+}
+
+#ddd{
+    position: absolute;
+    background-color: rgb(43, 3, 3);
+    height: 60%;
+    width: 30%;
+    top: 20%;
+    left: 5%;
+}
+#san{
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    padding: 10px;
+    width:80%;
+    text-align: center;
+    outline: none; 
+    
+}
+#em{
+    position: absolute;
+    top: 30%;
+    left: 5%;
+    padding: 10px;
+    width:80%;
+    text-align: center;
+    outline: none;
+    
+}
+
+#ph{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    padding: 10px;
+    width:80%;
+    text-align: center;
+    outline: none;
+    
+}
+#ent{
+    position:absolute ;
+    left: 5%;
+    padding: 10px;
+    width:80%;
+    text-align: center;
+    top: 80%;
+background-color: red;
+outline: none;
+}
+#kk{
+    position: absolute;
+    top: 35%;
+    font-size: 40px;
+    left: 35%;
+    font-weight: 900;
+    font-family: fantasy;
+}
+
+
+
+/* media query */
+@media (max-width:320px) {
+    #nav{
+        display: grid;
+        gap: 10px;
+        justify-content: end;
+        background-color: rgba(255, 0, 0, 0.4);
+        padding: 25px;
+        flex-direction: row;
+        
+        
+    }
+    a{
+        text-decoration: none;
+        font-size: 10px;
+        color: white;
+    }
+    #sec{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+        background-image: url(image/foreststud.jpg);
+        background-size:cover ;
+    }
+    #kk{
+        position: absolute;
+        top: 35%;
+        font-size: 20px;
+        left: 25%;
+        font-weight: 900;
+        font-family: fantasy;
+    }
+    #about{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-color: gold;
+    
+    }
+    #text{
+        position: absolute;
+        top: 30%;
+        font-size: 15px;
+        font-style: italic;
+        left: 5%;
+    }
+    #ser{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/1000090821.jpg);
+    background-size: cover;
+    
+    }
+    #one{
+        position: absolute;
+        top: 20%;
+        font-size: 15px;
+        color: #000 ;
+        font-weight: bold;
+        left: 5%;
+    }
+    #tact{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/bg-slides-2.png);
+    background-size: cover;
+    
+    
+    
+    
+    }
+    #ddd{
+        position: absolute;
+        background-color: rgb(43, 3, 3);
+        height: 60%;
+        width: 70%;
+        top: 30%;
+        left: 15%;
+    }
+
+}
+
+@media (min-width:321px) and (max-width:375px) {
+    #nav{
+        display: grid;
+        gap: 10px;
+        justify-content: end;
+        background-color: rgba(255, 0, 0, 0.4);
+        padding: 25px;
+        flex-direction: row;
+        
+        
+    }
+    a{
+        text-decoration: none;
+        font-size: 10px;
+        color: white;
+    }
+    #sec{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+        background-image: url(image/foreststud.jpg);
+        background-size:cover ;
+    }
+    #kk{
+        position: absolute;
+        top: 35%;
+        font-size: 20px;
+        left: 25%;
+        font-weight: 900;
+        font-family: fantasy;
+    }
+    #about{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-color: gold;
+    
+    }
+    #text{
+        position: absolute;
+        top: 30%;
+        font-size: 15px;
+        font-style: italic;
+        left: 5%;
+    }
+    #ser{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/1000090821.jpg);
+    background-size: cover;
+    
+    }
+     #one{
+        position: absolute;
+        top: 35%;
+        font-size: 15px;
+        color: #000 ;
+        font-weight: bold;
+        left: 5%;
+    }
+    #tact{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/bg-slides-2.png);
+    background-size: cover;
+    
+    
+    
+    
+    }
+    #ddd{
+        position: absolute;
+        background-color: rgb(43, 3, 3);
+        height: 60%;
+        width: 70%;
+        top: 35%;
+        left: 15%;
+    }
+    
+    
+    
+}
+@media (min-width:376px) and (max-width:425px) {
+    #nav{
+        display: grid;
+        gap: 10px;
+        justify-content: end;
+        background-color: rgba(255, 0, 0, 0.4);
+        padding: 25px;
+        flex-direction: row;
+        
+        
+    }
+    a{
+        text-decoration: none;
+        font-size: 10px;
+        color: white;
+    }
+    #sec{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+        background-image: url(image/foreststud.jpg);
+        background-size:cover ;
+    }
+    #kk{
+        position: absolute;
+        top: 35%;
+        font-size: 20px;
+        left: 35%;
+        font-weight: 900;
+        font-family: fantasy;
+    }
+    #about{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-color: gold;
+    
+    }
+    #text{
+        position: absolute;
+        top: 30%;
+        font-size: 15px;
+        font-style: italic;
+        left: 5%;
+    }
+    #ser{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/1000090821.jpg);
+    background-size: cover;
+    
+    }
+    #one{
+        position: absolute;
+        top: 30%;
+        font-size: 15px;
+        color: #000 ;
+        font-weight: bold;
+        left: 5%;
+    }
+    #tact{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/bg-slides-2.png);
+    background-size: cover;
+    
+    
+    
+    
+    }
+    #ddd{
+        position: absolute;
+        background-color: rgb(43, 3, 3);
+        height: 60%;
+        width: 70%;
+        top: 35%;
+        left: 15%;
+    }
+    
+    
+
+}
+@media (min-width: 426px) and (max-width:768px) {
+    #nav{
+        display: grid;
+        gap: 10px;
+        justify-content: end;
+        background-color: rgba(255, 0, 0, 0.4);
+        padding: 25px;
+        flex-direction: row;
+        
+        
+    }
+    a{
+        text-decoration: none;
+        font-size: 20px;
+        color: white;
+    }
+    #sec{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+        background-image: url(image/foreststud.jpg);
+        background-size:cover ;
+    }
+    #kk{
+        position: absolute;
+        top: 35%;
+        font-size: 30px;
+        left: 30%;
+        font-weight: 900;
+        font-family: fantasy;
+    }
+    #about{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-color: gold;
+    
+    }
+    #text{
+        position: absolute;
+        top: 30%;
+        font-size: 20px;
+        font-style: italic;
+        left: 5%;
+    }
+    #ser{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/1000090821.jpg);
+    background-size: cover;
+    
+    }
+    #one{
+        position: absolute;
+        top: 30%;
+        font-size: 25px;
+        color: #000 ;
+        font-weight: bold;
+        left: 5%;
+    }
+    #tact{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/bg-slides-2.png);
+    background-size: cover;
+    
+    
+    
+    
+    }
+    #ddd{
+        position: absolute;
+        background-color: rgb(43, 3, 3);
+        height: 60%;
+        width: 70%;
+        top: 35%;
+        left: 15%;
+    }
+
+}
+@media (min-width:769px) and (max-width:1024px){
+    #nav{
+        display: grid;
+        gap: 10px;
+        justify-content: end;
+        background-color: rgba(255, 0, 0, 0.4);
+        padding: 25px;
+        flex-direction: row;
+        
+        
+    }
+    a{
+        text-decoration: none;
+        font-size: 20px;
+        color: white;
+    }
+    #sec{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+        background-image: url(image/foreststud.jpg);
+        background-size:cover ;
+    }
+    #kk{
+        position: absolute;
+        top: 35%;
+        font-size: 40px;
+        left: 30%;
+        font-weight: 900;
+        font-family: fantasy;
+    }
+    #about{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-color: gold;
+    
+    }
+    #text{
+        position: absolute;
+        top: 25%;
+        font-size: 40px;
+        font-style: italic;
+        left: 5%;
+    }
+    #ser{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/1000090821.jpg);
+    background-size: cover;
+    
+    }
+    #one{
+        position: absolute;
+        top: 30%;
+        font-size: 40px;
+        color: #000 ;
+        font-weight: bold;
+        left: 5%;
+    }
+    #tact{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0%;
+        left: 0%;
+    background-image: url(image/bg-slides-2.png);
+    background-size: cover;
+    
+    
+    
+    
+    }
+    #ddd{
+        position: absolute;
+        background-color: rgb(43, 3, 3);
+        height: 60%;
+        width: 70%;
+        top: 35%;
+        left: 15%;
+    }
+
+}
+
+
